@@ -32,7 +32,7 @@
     "prix": 55,
     "photo": "img/stock/tempImageAqpbRt.jpg",
     "lien_stripe": "https://buy.stripe.com/eVqeVc20p43b8Zn4rFgEg0p",
-    "vendu": false
+    "vendu": true
   },
   {
     "nom": "Shella",
@@ -50,7 +50,7 @@
     "prix": 40,
     "photo": "img/stock/quadra-chocolat.jpg",
     "lien_stripe": "https://buy.stripe.com/5kQ28q34t8jrejHbU7gEg05",
-    "vendu": false
+    "vendu": true
   },
   {
     "nom": "Arca",
@@ -68,7 +68,7 @@
     "prix": 40,
     "photo": "img/stock/pquadra-kaki.jpg",
     "lien_stripe": "https://buy.stripe.com/9B66oG9sR1V38Zne2fgEg04",
-    "vendu": false
+    "vendu": true
   },
   {
     "nom": "Quadra Mini",
@@ -177,7 +177,7 @@
     "ancien_prix": 33,
     "photo": "img/stock/quadra-bleu.jpg",
     "lien_stripe": "https://buy.stripe.com/4gM14m34t0QZ7VjcYbgEg0g",
-    "vendu": false
+    "vendu": true
   },
   {
     "nom": "Pochette Quadra Mini",
@@ -271,6 +271,6 @@
     "prix": 75,
     "photo": "img/stock/IMG_2615.jpeg",
     "lien_stripe": "https://buy.stripe.com/28EaEW5cB57fa3rgangEg0w",
-    "vendu": false
+    "vendu": true
   }
 ]
