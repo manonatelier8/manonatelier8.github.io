@@ -266,7 +266,8 @@
     "nom": "Arca Medium",
     "couleur": "Écru et marron, à sequins ",
     "saison": "Automne-Hiver",
-    "prix": 45,
+    "prix": 35,
+    "ancien_prix": 45,
     "photo": "img/stock/IMG_2590.jpeg",
     "lien_stripe": "https://buy.stripe.com/bJe5kC6gFbvD6Rf5vJgEg0x",
     "vendu": false
