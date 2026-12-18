@@ -239,7 +239,8 @@
     "nom": "Quadra Mini",
     "couleur": " Jaguar - Mélange de textures",
     "saison": "Automne-Hiver",
-    "prix": 40,
+    "prix": 35,
+    "ancien_prix": 30,
     "photo": "img/stock/IMG_1880.jpeg",
     "lien_stripe": "https://buy.stripe.com/bJe28qeNb57f0sRe2fgEg0s",
     "vendu": false
