@@ -1,4 +1,8 @@
 /* Manon Atelier · scripts du site */
+if (window.location.hostname === "manonatelier8.github.io") {
+  window.location.replace("https://manonatelier.myshopify.com/");
+}
+
 (function () {
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
